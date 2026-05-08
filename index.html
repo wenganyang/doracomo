@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>doracomo - Luxury Fashion & OEM/ODM Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <p data-i18n="cookie_text">This website uses cookies to enhance your experience.</p>
+            <div class="cookie-buttons">
+                <button class="btn-secondary" id="declineCookie" data-i18n="cookie_decline">Decline All</button>
+                <button class="btn-primary" id="acceptCookie" data-i18n="cookie_accept">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- B2B Notice Bar -->
+    <div class="b2b-notice">
+        <p>
+            <span data-i18n="b2b_notice_text">OEM/ODM Services Available</span>
+            <a href="#b2b-services" class="b2b-cta" data-i18n="b2b_notice_cta">Partner With Us</a>
+        </p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="header-left">
+                <button class="menu-btn" id="menuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                </div>
+            </div>
+            <div class="header-center">
+                <h1 class="logo">doracomo</h1>
+            </div>
+            <div class="header-right">
+                <button class="icon-btn" id="searchBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="M21 21l-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" id="wishlistBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" id="cartBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="#contact-sales" class="header-b2b-btn" data-i18n="header_b2b_btn">B2B Partnership</a>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="nav" id="nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-i18n="nav_highlight">Highlights</a>
+                    <div class="dropdown">
+                        <div class="dropdown-content">
+                            <a href="#" class="dropdown-link" data-i18n="nav_new">New Arrivals</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_collection">Collection</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_limited">Limited Edition</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-i18n="nav_readytowear">Ready-to-Wear</a>
+                    <div class="dropdown">
+                        <div class="dropdown-content">
+                            <a href="#" class="dropdown-link" data-i18n="nav_dress">Dresses</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_coat">Coats</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_top">Tops</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_pants">Pants</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_skirt">Skirts</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_knit">Knitwear</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-i18n="nav_bags">Bags</a>
+                    <div class="dropdown">
+                        <div class="dropdown-content">
+                            <a href="#" class="dropdown-link" data-i18n="nav_handbag">Handbags</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_shoulder">Shoulder Bags</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_mini">Mini Bags</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_tote">Tote Bags</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-i18n="nav_shoes">Shoes</a>
+                    <div class="dropdown">
+                        <div class="dropdown-content">
+                            <a href="#" class="dropdown-link" data-i18n="nav_heels">Heels</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_flats">Flats</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_sneakers">Sneakers</a>
+                            <a href="#" class="dropdown-link" data-i18n="nav_boots">Boots</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#b2b-services" class="nav-link nav-link-b2b" data-i18n="nav_b2b">B2B Services</a>
+                    <div class="dropdown dropdown-wide">
+                        <div class="dropdown-content">
+                            <a href="#oem-service" class="dropdown-link" data-i18n="nav_oem">OEM Manufacturing</a>
+                            <a href="#odm-service" class="dropdown-link" data-i18n="nav_odm">ODM Design</a>
+                            <a href="#factory-tour" class="dropdown-link" data-i18n="nav_factory">Factory Tour</a>
+                            <a href="#partners" class="dropdown-link" data-i18n="nav_partners">Our Partners</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-content">
+            <button class="close-search" id="closeSearch">&times;</button>
+            <input type="text" class="search-input" data-i18n-placeholder="search_placeholder" placeholder="Search products, styles, services...">
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide active">
+                <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1920&q=80');"></div>
+                <div class="slide-content">
+                    <h2 class="slide-title" data-i18n="hero1_title">Spring Summer 2024</h2>
+                    <p class="slide-subtitle" data-i18n="hero1_subtitle">Discover new fashion attitudes</p>
+                    <a href="#" class="slide-cta" data-i18n="hero1_cta">Shop Now</a>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80');"></div>
+                <div class="slide-content slide-content-b2b">
+                    <span class="slide-badge" data-i18n="hero2_badge">B2B Solutions</span>
+                    <h2 class="slide-title" data-i18n="hero2_title">Premium Manufacturing</h2>
+                    <p class="slide-subtitle" data-i18n="hero2_subtitle">From design to delivery, we craft excellence</p>
+                    <a href="#b2b-services" class="slide-cta slide-cta-b2b" data-i18n="hero2_cta">Partner With Us</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn" id="prevBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6"></path>
+                </svg>
+            </button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn" id="nextBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6"></path>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80');"></div>
+                    <h3 class="category-title" data-i18n="cat_readytowear">Ready-to-Wear</h3>
+                    <a href="#" class="category-link" data-i18n="cat_explore">Explore</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80');"></div>
+                    <h3 class="category-title" data-i18n="cat_bags">Bags</h3>
+                    <a href="#" class="category-link" data-i18n="cat_explore">Explore</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80');"></div>
+                    <h3 class="category-title" data-i18n="cat_shoes">Shoes</h3>
+                    <a href="#" class="category-link" data-i18n="cat_explore">Explore</a>
+                </div>
+                <div class="category-card category-card-b2b">
+                    <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80');"></div>
+                    <div class="category-b2b-badge" data-i18n="cat_b2b_badge">B2B</div>
+                    <h3 class="category-title" data-i18n="cat_custom">Custom Manufacturing</h3>
+                    <a href="#b2b-services" class="category-link" data-i18n="cat_learnmore">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Services Section -->
+    <section class="b2b-services" id="b2b-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="b2b_section_badge">Business Solutions</span>
+                <h2 class="section-title" data-i18n="b2b_section_title">Our B2B Services</h2>
+                <p class="section-subtitle" data-i18n="b2b_section_subtitle">From concept to creation, we provide end-to-end fashion manufacturing solutions</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" id="oem-service">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_oem_title">OEM Manufacturing</h3>
+                    <p class="service-desc" data-i18n="service_oem_desc">Produce your designs with our premium manufacturing capabilities. Full quality control and on-time delivery guaranteed.</p>
+                    <ul class="service-features">
+                        <li data-i18n="service_oem_f1">Low MOQ starting from 100 pieces</li>
+                        <li data-i18n="service_oem_f2">15-30 day lead time</li>
+                        <li data-i18n="service_oem_f3">Full QC inspection</li>
+                    </ul>
+                    <a href="#contact-sales" class="service-cta" data-i18n="service_cta">Request Quote</a>
+                </div>
+                
+                <div class="service-card" id="odm-service">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_odm_title">ODM Design</h3>
+                    <p class="service-desc" data-i18n="service_odm_desc">Our in-house design team creates original collections tailored to your brand identity and market needs.</p>
+                    <ul class="service-features">
+                        <li data-i18n="service_odm_f1">Trend forecasting & research</li>
+                        <li data-i18n="service_odm_f2">Full collection development</li>
+                        <li data-i18n="service_odm_f3">Private label options</li>
+                    </ul>
+                    <a href="#contact-sales" class="service-cta" data-i18n="service_cta">Request Quote</a>
+                </div>
+                
+                <div class="service-card" id="factory-tour">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9,22 9,12 15,12 15,22"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_factory_title">Factory Tour</h3>
+                    <p class="service-desc" data-i18n="service_factory_desc">Visit our state-of-the-art facilities or take a virtual tour to see our manufacturing process firsthand.</p>
+                    <ul class="service-features">
+                        <li data-i18n="service_factory_f1">Virtual 360° tour available</li>
+                        <li data-i18n="service_factory_f2">On-site visit by appointment</li>
+                        <li data-i18n="service_factory_f3">Meet our expert team</li>
+                    </ul>
+                    <a href="#contact-sales" class="service-cta" data-i18n="service_factory_cta">Book Tour</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title" data-i18n="products_title">New Arrivals</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Factory Stats Section -->
+    <section class="factory-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label" data-i18n="stat_years">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500K+</span>
+                    <span class="stat-label" data-i18n="stat_pieces">Pieces/Year</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label" data-i18n="stat_partners">Global Partners</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">ISO 9001</span>
+                    <span class="stat-label" data-i18n="stat_certified">Certified Quality</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners" id="partners">
+        <div class="container">
+            <h2 class="section-title" data-i18n="partners_title">Trusted By Leading Brands</h2>
+            <div class="partners-grid">
+                <div class="partner-logo">LUXE</div>
+                <div class="partner-logo">MODE</div>
+                <div class="partner-logo">CHIC</div>
+                <div class="partner-logo">STYLE</div>
+                <div class="partner-logo">ELEGANCE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured">
+        <div class="featured-content">
+            <div class="featured-image" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1920&q=80');"></div>
+            <div class="featured-text">
+                <h2 data-i18n="featured_title">Summer Selection</h2>
+                <p data-i18n="featured_subtitle">Interpret style with lightness</p>
+                <a href="#" class="btn-ghost" data-i18n="featured_cta">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Sales Section -->
+    <section class="contact-sales" id="contact-sales">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-badge" data-i18n="contact_badge">Let's Talk Business</span>
+                    <h2 class="section-title" data-i18n="contact_title">Ready to Partner With Us?</h2>
+                    <p class="section-subtitle" data-i18n="contact_subtitle">Our team is ready to discuss your project requirements and provide tailored solutions.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <span class="detail-label" data-i18n="contact_email_label">Email Us</span>
+                                <span class="detail-value">b2b@doracomo.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <span class="detail-label" data-i18n="contact_phone_label">Call Us</span>
+                                <span class="detail-value">+86 123 4567 8900</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="form_name">Name *</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_company">Company *</label>
+                            <input type="text" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="form_email">Email *</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="form_phone">Phone</label>
+                            <input type="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form_service">Service Interested</label>
+                        <select>
+                            <option data-i18n="form_service_oem">OEM Manufacturing</option>
+                            <option data-i18n="form_service_odm">ODM Design</option>
+                            <option data-i18n="form_service_both">Both</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form_message">Message *</label>
+                        <textarea rows="4" required data-i18n-placeholder="form_message_placeholder" placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full" data-i18n="form_submit">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div>
+                    <h2 data-i18n="newsletter_title">Stay Connected</h2>
+                    <p data-i18n="newsletter_subtitle">Get the latest news, trends, and exclusive offers</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" data-i18n-placeholder="newsletter_email" placeholder="Email *" required>
+                    <button type="submit" data-i18n="newsletter_subscribe">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 data-i18n="footer_service">Customer Service</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer_contact">Contact Us</a></li>
+                        <li><a href="#" data-i18n="footer_shipping">Shipping Information</a></li>
+                        <li><a href="#" data-i18n="footer_returns">Returns & Exchanges</a></li>
+                        <li><a href="#" data-i18n="footer_size">Size Guide</a></li>
+                        <li><a href="#" data-i18n="footer_faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_b2b">B2B Partnership</h4>
+                    <ul>
+                        <li><a href="#b2b-services" data-i18n="footer_oem">OEM Services</a></li>
+                        <li><a href="#b2b-services" data-i18n="footer_odm">ODM Design</a></li>
+                        <li><a href="#contact-sales" data-i18n="footer_request">Request Quote</a></li>
+                        <li><a href="#partners" data-i18n="footer_partners">Our Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_about">About Us</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer_brand">Brand Story</a></li>
+                        <li><a href="#factory-tour" data-i18n="footer_factory">Our Factory</a></li>
+                        <li><a href="#" data-i18n="footer_sustainability">Sustainability</a></li>
+                        <li><a href="#" data-i18n="footer_careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_follow">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Weibo</a>
+                        <a href="#" class="social-link">WeChat</a>
+                        <a href="#" class="social-link">Xiaohongshu</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-logo">doracomo</div>
+                <p data-i18n="footer_copyright">&copy; 2024 doracomo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
