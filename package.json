@@ -1,0 +1,12 @@
+{
+  "name": "doracomo-website",
+  "version": "1.0.0",
+  "description": "doracomo fashion website with B2B services",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["fashion", "b2b", "ecommerce"],
+  "author": "doracomo",
+  "license": "MIT"
+}
