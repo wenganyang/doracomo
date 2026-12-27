@@ -135,6 +135,8 @@ const translations = {
         alert_subscribe: "Thank you for subscribing! You will receive our latest news.",
         alert_contact: "Thank you for your inquiry! We will contact you soon.",
         products: [
+            { name: "Sculptural Satin Slingback", price: "$698" },
+            { name: "Thin-Sole Mesh Sneaker", price: "$598" },
             { name: "Silk Dress", price: "$398" },
             { name: "Leather Handbag", price: "$568" },
             { name: "Wool Coat", price: "$688" },
@@ -280,6 +282,8 @@ const translations = {
         alert_subscribe: "感谢订阅！您将收到我们的最新资讯。",
         alert_contact: "感谢您的询盘！我们将尽快与您联系。",
         products: [
+            { name: "雕塑缎面后跟带高跟鞋", price: "¥4,980" },
+            { name: "薄底网纱运动鞋", price: "¥4,280" },
             { name: "丝绸连衣裙", price: "¥3,980" },
             { name: "皮革手提包", price: "¥5,680" },
             { name: "羊毛大衣", price: "¥6,880" },
@@ -294,6 +298,8 @@ const translations = {
 
 // Product images (shared)
 const productImages = [
+    "assets/satin_slingback.jpg",
+    "assets/ballet_sneaker.jpg",
     "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80",
     "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80",
     "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80",
